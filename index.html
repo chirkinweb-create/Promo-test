@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>belle you — Без границ</title>
+  <meta name="description" content="Бесшовная база belle you: бра и трусики с высокой посадкой, которые повторяют каждое движение.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="assets/hero.webp">
+  <link rel="stylesheet" href="styles.css?v=3">
+</head>
+<body>
+
+  <header class="header">
+    <div class="header__inner safe">
+      <nav class="header__nav" aria-label="Основная навигация">
+        <a href="#collection" class="header__link">Каталог</a>
+        <span class="header__lang"><a href="#" class="header__link" aria-current="true">RU</a><span aria-hidden="true"> | </span><a href="#" class="header__link header__link--muted">COM</a></span>
+      </nav>
+
+      <a href="#" class="logo" aria-label="belle you — на главную">belle you</a>
+
+      <ul class="header__icons">
+        <li><a href="#" class="icon-btn" aria-label="Поиск">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.25"/><path d="M15.2 15.2 20.5 20.5"/></svg>
+        </a></li>
+        <li><a href="#" class="icon-btn" aria-label="Избранное">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19.8s-7.6-4.5-7.6-10.1A4.3 4.3 0 0 1 12 7.4a4.3 4.3 0 0 1 7.6 2.3c0 5.6-7.6 10.1-7.6 10.1Z"/></svg>
+        </a></li>
+        <li><a href="#" class="icon-btn" aria-label="Корзина">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8.5h14l-1.1 11.5H6.1L5 8.5Z"/><path d="M9 8.5V7a3 3 0 0 1 6 0v1.5"/></svg>
+        </a></li>
+        <li><a href="#" class="icon-btn" aria-label="Профиль">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8.5" r="3.6"/><path d="M5 20.2c.8-3.7 3.6-5.6 7-5.6s6.2 1.9 7 5.6"/></svg>
+        </a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media">
+        <img class="hero__img" src="assets/hero.webp" width="2000" height="857"
+             alt="Модель в бесшовном пудрово-розовом комплекте: бра и трусики с высокой посадкой">
+      </div>
+
+      <div class="hero__inner safe">
+        <h1 class="hero__title" id="hero-title">
+          <span class="hero__word hero__word--l" data-elastic>Без</span>
+          <span class="hero__word hero__word--r" data-elastic>границ</span>
+        </h1>
+
+        <div class="hero__copy">
+          <p class="hero__lead">Бесшовная база, которая повторяет каждое движение</p>
+          <a href="#collection" class="btn"><span class="btn__label">Выбрать оттенок</span></a>
+        </div>
+
+        <a href="#motion-section" class="scroll-cue" aria-label="Листай вниз">
+          <span class="scroll-cue__label">Листай</span>
+          <span class="scroll-cue__line" aria-hidden="true"></span>
+        </a>
+      </div>
+    </section>
+
+    <!-- Блок 2: Посадка и детали -->
+    <section id="motion-section" class="fit" aria-labelledby="fit-title">
+      <div class="fit__inner safe">
+        <div class="fit__head">
+          <p class="eyebrow">01 / Посадка и детали</p>
+          <h2 class="fit__title" id="fit-title">Тянется за тобой</h2>
+          <p class="fit__lead">Бесшовная микрофибра мягко повторяет контуры тела и мгновенно возвращается в форму.</p>
+        </div>
+
+        <ul class="details">
+          <li>
+            <button type="button" class="detail" aria-pressed="false" aria-controls="fit-media" data-index="0" data-label="Тонкая бретель — крупный план">
+              <span class="detail__mark" aria-hidden="true"></span>
+              <span class="detail__name">Тонкая бретель</span>
+              <span class="detail__body"><span class="detail__text">Мягкое натяжение без следов на плечах.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="detail" aria-pressed="false" aria-controls="fit-media" data-index="1" data-label="Плоский край — крупный план">
+              <span class="detail__mark" aria-hidden="true"></span>
+              <span class="detail__name">Плоский край</span>
+              <span class="detail__body"><span class="detail__text">Проклеенная линия незаметна под одеждой.</span></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="detail" aria-pressed="false" aria-controls="fit-media" data-index="2" data-label="Матовая фактура — крупный план">
+              <span class="detail__mark" aria-hidden="true"></span>
+              <span class="detail__name">Матовая фактура</span>
+              <span class="detail__body"><span class="detail__text">Гладкое дышащее полотно без жёстких швов.</span></span>
+            </button>
+          </li>
+        </ul>
+
+        <figure class="fit__media" id="fit-media">
+          <div class="fit__frame">
+            <div class="fit__parallax">
+              <img class="fit__img" src="assets/closeup.webp" width="2000" height="1125" loading="lazy"
+                   alt="Крупный план: бесшовный пудрово-розовый бра, рука модели у тонкой бретели">
+            </div>
+          </div>
+          <figcaption class="fit__caption">
+            <span class="fit__hint">Выбери деталь, чтобы рассмотреть ближе</span>
+            <span class="fit__counter" aria-live="polite"></span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Блок 3: Оттенки и эластичность (сюда ведёт «Выбрать оттенок») -->
+    <section id="collection" class="shades" data-shade="rose" aria-labelledby="shades-title">
+      <div class="shades__inner safe">
+        <div class="shades__top">
+          <p class="eyebrow">02 / Оттенки и эластичность</p>
+          <div class="swatches" role="group" aria-label="Оттенок">
+            <button type="button" class="swatch is-active" aria-pressed="true" data-shade="rose">
+              <span class="swatch__chip" style="background:#C8ABA4" aria-hidden="true"></span>
+              <span class="swatch__name">Пыльная роза</span>
+            </button>
+            <button type="button" class="swatch" aria-pressed="false" data-shade="graphite">
+              <span class="swatch__chip" style="background:#3A3B3D" aria-hidden="true"></span>
+              <span class="swatch__name">Графит</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="stretch__frame">
+          <div class="stretch__zoom">
+            <img class="stretch__img stretch__img--rose is-visible" data-shade="rose" src="assets/shade-rose.webp" width="2000" height="857" loading="lazy"
+                 alt="Комплект в оттенке «Пыльная роза»: модель стоит спиной, опираясь рукой о светлую стену">
+            <img class="stretch__img stretch__img--graphite" data-shade="graphite" src="assets/shade-graphite.webp" width="2000" height="857" loading="lazy"
+                 alt="Комплект в оттенке «Графит»: модель сидит на светлом бетонном подиуме">
+          </div>
+        </div>
+
+        <h2 class="stretch__word" id="shades-title">Эластичность</h2>
+
+        <div class="pull">
+          <span class="pull__label pull__label--start">Потяни →</span>
+          <div class="pull__track" role="slider" tabindex="0" aria-label="Натяжение полотна"
+               aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0%">
+            <span class="pull__line" aria-hidden="true"></span>
+            <span class="pull__fill" aria-hidden="true"></span>
+            <span class="pull__thumb" aria-hidden="true"><span class="pull__value">0%</span></span>
+          </div>
+          <span class="pull__label pull__label--end">100% возврат в форму</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Блок 4: Невесомость — кульминация и CTA -->
+    <section id="finale" class="finale" aria-labelledby="finale-title">
+      <div class="finale__media">
+        <!-- Desktop: поверх чистой стены слева сверху; вертикаль: над кадром -->
+        <div class="finale__overlay safe">
+          <div class="finale__head">
+            <p class="eyebrow">03 / Невесомость</p>
+            <h2 class="finale__title" id="finale-title">Свобода, которую не замечаешь</h2>
+            <a href="#" class="btn finale__cta"><span class="btn__label">В каталог</span></a>
+          </div>
+        </div>
+        <img class="finale__img" src="assets/finale-clean.webp" width="2000" height="857" loading="lazy"
+             alt="Модель в пудрово-розовом комплекте идёт по студии, за ней летит лёгкая светлая ткань">
+      </div>
+    </section>
+  </main>
+
+  <div class="safe-zone" aria-hidden="true" hidden><span>safe zone 1920 × 1080</span></div>
+
+  <script src="app.js?v=3" defer></script>
+</body>
+</html>
